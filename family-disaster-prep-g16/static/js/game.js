@@ -9,7 +9,7 @@ const I18N = {
       result: "4. 生存結局與衛教手札"
     },
     setupHeading: "步驟一：設定家庭成員與主要災害",
-    setupSubtitle: "不同家庭成員有專屬隱含需求（長者需要處方藥／假牙清潔錠／成人紙尿褲；學生需要安撫桌遊或撲克牌）。",
+    setupSubtitle: "不同家庭成員有專屬需求（年邁長者需留意處方藥、假牙清潔錠或成人紙尿褲；學童可準備桌遊或撲克牌等情緒支持用品）。",
     familyLabel: "1. 選擇家庭組合",
     disasterLabel: "2. 選擇主要災害（Day 1）",
     toPack: "下一步：挑選物資",
@@ -30,7 +30,7 @@ const I18N = {
     replaySame: "沿用相同設定重玩",
     restartAll: "重新選擇家庭與災害",
     hintSenior: "提示：家庭含長者，建議留意「處方藥」、「假牙清潔錠」或「成人紙尿褲」等長者專屬物資。",
-    hintStudent: "提示：家庭含學生／兒童，建議留意「安撫桌遊」或「撲克牌」以穩定情緒。",
+    hintStudent: "提示：家有學童，可準備「安撫桌遊」或「撲克牌」協助穩定情緒。",
     hintCount: (n) => `目前選擇 ${n} 項，需恰好挑選 10 項才能開始模擬。`,
     endings: {
       death: {
@@ -70,7 +70,7 @@ const I18N = {
       result: "4. Ending & Debrief"
     },
     setupHeading: "Step 1: Choose Family Profile & Primary Disaster",
-    setupSubtitle: "Different family members have implicit needs (Seniors: prescription meds, denture tablets, adult diapers; Students: comforting board games or playing cards).",
+    setupSubtitle: "Household needs vary (older adults may need prescriptions, denture care, or adult diapers; school-age children may benefit from board games or playing cards).",
     familyLabel: "1. Select Household Profile",
     disasterLabel: "2. Select Primary Disaster (Day 1)",
     toPack: "Next: Pack Supplies",
@@ -91,7 +91,7 @@ const I18N = {
     replaySame: "Replay Same Setup",
     restartAll: "Change Setup",
     hintSenior: "Tip: Household includes a Senior — consider prescription medicine, denture cleaner, or adult diapers.",
-    hintStudent: "Tip: Household includes a Student — consider comforting board games or playing cards for stress relief.",
+    hintStudent: "Tip: A school-age child is in the household — consider board games or playing cards for stress relief.",
     hintCount: (n) => `${n} item(s) selected. Pick exactly 10 items to start.`,
     endings: {
       death: {
@@ -128,29 +128,29 @@ const FAMILY_PROFILES = [
     id: "adult_couple",
     hasSenior: false,
     hasStudent: false,
-    zh: { title: "雙薪成人家庭", desc: "兩位具備基本行動能力的成年人，著重飲水、糧食、照明與傷口防護。" },
-    en: { title: "Adult Couple", desc: "Two mobile adults; focuses on water, rations, lighting, and basic first aid." }
+    zh: { title: "一般成人", desc: "以一般成人為主，著重飲水、糧食、照明與基本醫療需求。" },
+    en: { title: "General Adults", desc: "An adult household focusing on water, food, lighting, and basic medical needs." }
   },
   {
     id: "with_senior",
     hasSenior: true,
     hasStudent: false,
-    zh: { title: "三代同堂（含長者）", desc: "包含行動或慢性病照護需求的長者，需留意處方藥、假牙清潔錠或成人紙尿褲。" },
-    en: { title: "Multigenerational (With Senior)", desc: "Includes a senior; pay attention to prescription meds, denture care, or adult diapers." }
+    zh: { title: "家有年邁長者", desc: "家中有年邁長者，需依個人狀況留意處方藥、假牙清潔錠或成人紙尿褲等照護用品。" },
+    en: { title: "Household With an Older Adult", desc: "Consider personal needs such as prescriptions, denture care, or adult diapers." }
   },
   {
     id: "with_student",
     hasSenior: false,
     hasStudent: true,
-    zh: { title: "小家庭（含學生／兒童）", desc: "包含就學中的孩子，長期停電或受困時需留意安撫桌遊或撲克牌等情緒支持。" },
-    en: { title: "Family With Student", desc: "Includes a student; comforting board games or playing cards help ease stress." }
+    zh: { title: "家有學童", desc: "家中有就學中的孩子，可準備桌遊或撲克牌等用品，協助應對避難期間的緊張情緒。" },
+    en: { title: "Household With a School-Age Child", desc: "Board games or playing cards can help a child cope with stress during an evacuation." }
   },
   {
     id: "full_family",
     hasSenior: true,
     hasStudent: true,
-    zh: { title: "全齡家庭（長者＋成人＋學生）", desc: "跨世代組合，最考驗 10 項物資的精準取捨與情境覆蓋度。" },
-    en: { title: "Full Household (Senior + Adult + Student)", desc: "Tests smart trade-offs across all age groups within a strict 10-item limit." }
+    zh: { title: "全齡家庭", desc: "同時考量成人、年邁長者與學童需求，在 10 項限制內兼顧基本生存與情境應對。" },
+    en: { title: "All-Age Household", desc: "Balances adult, older adult, and school-age child needs within the 10-item limit." }
   }
 ];
 
@@ -274,7 +274,7 @@ const EXTRA_EVENTS = [
       c1: "Use board game, playing cards, or comfort item",
       c2: "Offer verbal reassurance and stay close"
     },
-    matchFn: (item) => item.target === "學生" || item.type === "安撫"
+    matchFn: (item) => item.target === "學童" || item.type === "安撫"
   },
   {
     id: "ev_rescue_check",
@@ -292,7 +292,7 @@ const EXTRA_EVENTS = [
       c1: "Use ID/documents or gear for smooth evacuation",
       c2: "Follow guides on foot to safety"
     },
-    matchFn: (item) => item.type === "證件" || item.scenario === "避難" || item.type === "裝備"
+    matchFn: (item) => item.type === "重要文件與財物" || item.scenario === "避難" || item.type === "裝備"
   }
 ];
 
@@ -552,7 +552,7 @@ function autoSuggestBag() {
     pickBy((it) => it.target === "長者");
   }
   if (fam?.hasStudent) {
-    pickBy((it) => it.target === "學生");
+    pickBy((it) => it.target === "學童");
   }
 
   pool
@@ -707,7 +707,7 @@ function pickEndingKey() {
     if (hasSeniorItem) return "senior";
   }
   if (fam?.hasStudent) {
-    const hasStudentItem = bag.some((i) => i.target === "學生" || i.type === "安撫");
+    const hasStudentItem = bag.some((i) => i.target === "學童" || i.type === "安撫");
     if (hasStudentItem) return "student";
   }
   return state.hp >= 5 ? "adult_1" : "adult_2";
@@ -753,10 +753,10 @@ function showResult() {
       ? "未納入「長者」專屬物資：建議補齊處方藥、假牙清潔錠或成人紙尿褲。"
       : "No Senior-specific items packed: consider prescription meds, denture tablets, or adult diapers.");
   }
-  if (fam?.hasStudent && !bag.some((i) => i.target === "學生")) {
+  if (fam?.hasStudent && !bag.some((i) => i.target === "學童")) {
     gaps.push(state.lang === "zh"
-      ? "未納入「學生」專屬物資：安撫桌遊或撲克牌有助於舒緩緊繃情緒。"
-      : "No Student-specific items packed: comforting board games or playing cards help ease stress.");
+      ? "未納入「學童」適用物資：安撫桌遊或撲克牌有助於舒緩緊繃情緒。"
+      : "No school-age child items packed: board games or playing cards can help ease stress.");
   }
   if (gaps.length === 0) {
     gaps.push(state.lang === "zh"

@@ -19,7 +19,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 3,
-      "icon": "🥫"
+      "icon": "🥤"
     },
     {
       "id": "item-02",
@@ -32,7 +32,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🥫"
+      "icon": "🍱"
     },
     {
       "id": "item-03",
@@ -58,7 +58,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🥫"
+      "icon": "🥛"
     },
     {
       "id": "item-05",
@@ -71,7 +71,7 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 1,
-      "icon": "🥫"
+      "icon": "🍫"
     },
     {
       "id": "item-06",
@@ -84,20 +84,20 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 1,
-      "icon": "🥫"
+      "icon": "🍬"
     },
     {
       "id": "item-07",
       "name": "綜合維他命",
       "name_en": "綜合維他命",
-      "type": "飲食",
-      "type_en": "Food & water",
+      "type": "醫療",
+      "type_en": "Medical",
       "target": "通用",
       "target_en": "General",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 1,
-      "icon": "🥫"
+      "icon": "💊"
     },
     {
       "id": "item-08",
@@ -149,7 +149,7 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 3,
-      "icon": "💊"
+      "icon": "🩹"
     },
     {
       "id": "item-12",
@@ -162,7 +162,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "🧴"
     },
     {
       "id": "item-13",
@@ -175,7 +175,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "😷"
     },
     {
       "id": "item-14",
@@ -201,7 +201,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "🧼"
     },
     {
       "id": "item-16",
@@ -214,7 +214,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "🩲"
     },
     {
       "id": "item-17",
@@ -227,7 +227,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "🩸"
     },
     {
       "id": "item-18",
@@ -240,7 +240,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "🦷"
     },
     {
       "id": "item-19",
@@ -253,7 +253,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 1,
-      "icon": "🧻"
+      "icon": "🧴"
     },
     {
       "id": "item-20",
@@ -266,7 +266,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 2,
-      "icon": "🧻"
+      "icon": "🛍️"
     },
     {
       "id": "item-21",
@@ -292,7 +292,7 @@
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "🔋"
     },
     {
       "id": "item-23",
@@ -305,7 +305,7 @@
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "🔌"
     },
     {
       "id": "item-24",
@@ -318,7 +318,7 @@
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "📻"
     },
     {
       "id": "item-25",
@@ -326,12 +326,12 @@
       "name_en": "高分貝哨子",
       "type": "裝備",
       "type_en": "Equipment",
-      "target": "學生",
-      "target_en": "Student",
+      "target": "通用",
+      "target_en": "General",
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 3,
-      "icon": "🔦"
+      "icon": "📣"
     },
     {
       "id": "item-26",
@@ -344,7 +344,7 @@
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 1,
-      "icon": "🔦"
+      "icon": "🔥"
     },
     {
       "id": "item-27",
@@ -357,7 +357,7 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "🔪"
     },
     {
       "id": "item-28",
@@ -370,7 +370,7 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 2,
-      "icon": "🪖"
+      "icon": "🧤"
     },
     {
       "id": "item-29",
@@ -378,12 +378,12 @@
       "name_en": "輕便雨衣",
       "type": "防護",
       "type_en": "Protection",
-      "target": "學生",
-      "target_en": "Student",
+      "target": "通用",
+      "target_en": "General",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🪖"
+      "icon": "🧥"
     },
     {
       "id": "item-30",
@@ -396,7 +396,7 @@
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 3,
-      "icon": "🪖"
+      "icon": "🛏️"
     },
     {
       "id": "item-31",
@@ -404,12 +404,12 @@
       "name_en": "暖暖包",
       "type": "防護",
       "type_en": "Protection",
-      "target": "長者",
-      "target_en": "Senior",
+      "target": "通用",
+      "target_en": "General",
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 1,
-      "icon": "🪖"
+      "icon": "♨️"
     },
     {
       "id": "item-32",
@@ -422,7 +422,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🪖"
+      "icon": "🧥"
     },
     {
       "id": "item-33",
@@ -435,33 +435,33 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 3,
-      "icon": "🪖"
+      "icon": "🥾"
     },
     {
       "id": "item-34",
       "name": "老花眼鏡",
       "name_en": "老花眼鏡",
-      "type": "防護",
-      "type_en": "Protection",
+      "type": "醫療",
+      "type_en": "Medical",
       "target": "長者",
       "target_en": "Senior",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🪖"
+      "icon": "👓"
     },
     {
       "id": "item-35",
       "name": "備用近視眼鏡",
       "name_en": "備用近視眼鏡",
-      "type": "防護",
-      "type_en": "Protection",
-      "target": "學生",
-      "target_en": "Student",
+      "type": "醫療",
+      "type_en": "Medical",
+      "target": "通用",
+      "target_en": "General",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🪖"
+      "icon": "👓"
     },
     {
       "id": "item-36",
@@ -469,8 +469,8 @@
       "name_en": "防災防砸頭套",
       "type": "防護",
       "type_en": "Protection",
-      "target": "學生",
-      "target_en": "Student",
+      "target": "學童",
+      "target_en": "School-age child",
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 3,
@@ -500,7 +500,7 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 1,
-      "icon": "🔦"
+      "icon": "🪢"
     },
     {
       "id": "item-39",
@@ -513,7 +513,7 @@
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 1,
-      "icon": "🔦"
+      "icon": "💡"
     },
     {
       "id": "item-40",
@@ -521,8 +521,8 @@
       "name_en": "輕便桌遊或撲克牌",
       "type": "安撫",
       "type_en": "Comfort",
-      "target": "學生",
-      "target_en": "Student",
+      "target": "學童",
+      "target_en": "School-age child",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 1,
@@ -539,7 +539,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "⛺"
     },
     {
       "id": "item-42",
@@ -552,7 +552,7 @@
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "🛌"
     },
     {
       "id": "item-43",
@@ -565,7 +565,7 @@
       "scenario": "停水",
       "scenario_en": "Water Outage",
       "hp": 2,
-      "icon": "🔦"
+      "icon": "💧"
     },
     {
       "id": "item-44",
@@ -578,14 +578,14 @@
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 1,
-      "icon": "🔦"
+      "icon": "📦"
     },
     {
       "id": "item-45",
-      "name": "身份證與健保卡影本",
+      "name": "身分證與健保卡影本",
       "name_en": "身份證與健保卡影本",
-      "type": "證件",
-      "type_en": "Documents",
+      "type": "重要文件與財物",
+      "type_en": "Important documents & valuables",
       "target": "通用",
       "target_en": "General",
       "scenario": "避難",
@@ -597,10 +597,10 @@
       "id": "item-46",
       "name": "學生證影本",
       "name_en": "學生證影本",
-      "type": "證件",
-      "type_en": "Documents",
-      "target": "學生",
-      "target_en": "Student",
+      "type": "重要文件與財物",
+      "type_en": "Important documents & valuables",
+      "target": "學童",
+      "target_en": "School-age child",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
@@ -610,53 +610,53 @@
       "id": "item-47",
       "name": "少量現金與零錢",
       "name_en": "少量現金與零錢",
-      "type": "證件",
-      "type_en": "Documents",
+      "type": "重要文件與財物",
+      "type_en": "Important documents & valuables",
       "target": "通用",
       "target_en": "General",
       "scenario": "停電",
       "scenario_en": "Power Blackout",
       "hp": 3,
-      "icon": "🪪"
+      "icon": "💵"
     },
     {
       "id": "item-48",
       "name": "緊急聯絡資訊卡",
       "name_en": "緊急聯絡資訊卡",
-      "type": "證件",
-      "type_en": "Documents",
+      "type": "重要文件與財物",
+      "type_en": "Important documents & valuables",
       "target": "通用",
       "target_en": "General",
       "scenario": "受困",
       "scenario_en": "Trapped",
       "hp": 3,
-      "icon": "🪪"
+      "icon": "📇"
     },
     {
       "id": "item-49",
       "name": "存摺與重要契約影本",
       "name_en": "存摺與重要契約影本",
-      "type": "證件",
-      "type_en": "Documents",
+      "type": "重要文件與財物",
+      "type_en": "Important documents & valuables",
       "target": "通用",
       "target_en": "General",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 1,
-      "icon": "🪪"
+      "icon": "📄"
     },
     {
       "id": "item-50",
       "name": "備用住家鑰匙",
       "name_en": "備用住家鑰匙",
-      "type": "證件",
-      "type_en": "Documents",
+      "type": "裝備",
+      "type_en": "Equipment",
       "target": "通用",
       "target_en": "General",
       "scenario": "避難",
       "scenario_en": "Evacuation",
       "hp": 2,
-      "icon": "🪪"
+      "icon": "🔑"
     }
   ]
 }
