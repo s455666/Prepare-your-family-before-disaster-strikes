@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>家庭緊急避難包準備衛教小遊戲｜Family Disaster Preparedness Simulator</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">GROUP 16</span>
+      <h1 id="app-title">家庭緊急避難包準備衛教小遊戲</h1>
+    </div>
+    <div class="topbar-controls">
+      <div class="hp-pill" id="hp-display">HP: 10 / 10</div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="zh">中文</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="step-indicator" id="step-indicator">
+      <span class="step-chip active" data-step="setup" id="step-setup">1. 家庭與主災難設定</span>
+      <span class="step-chip" data-step="pack" id="step-pack">2. 挑選 10 項避難物資</span>
+      <span class="step-chip" data-step="sim" id="step-sim">3. 五日生存模擬</span>
+      <span class="step-chip" data-step="result" id="step-result">4. 生存結局與衛教手札</span>
+    </nav>
+
+    <!-- Step 1: Setup -->
+    <section class="card" id="panel-setup">
+      <h2 id="setup-heading">步驟一：設定家庭成員與主要災害</h2>
+      <p id="setup-subtitle">不同家庭成員有專屬隱含需求（長者需要處方藥／假牙清潔錠／成人紙尿褲；學生需要安撫桌遊或撲克牌）。</p>
+
+      <h3 id="family-label">1. 選擇家庭組合</h3>
+      <div class="grid-2" id="family-options"></div>
+
+      <h3 id="disaster-label" style="margin-top:20px;">2. 選擇主要災害（Day 1）</h3>
+      <div class="grid-2" id="disaster-options"></div>
+
+      <div class="actions-row">
+        <span id="setup-status" class="option-desc"></span>
+        <button type="button" class="btn btn-primary" id="btn-to-pack" disabled>下一步：挑選物資</button>
+      </div>
+    </section>
+
+    <!-- Step 2: Pack 10 items -->
+    <section class="card hidden" id="panel-pack">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
+        <h2 id="pack-heading">步驟二：從 50 項物資中挑選恰好 10 項</h2>
+        <strong id="pack-counter">已選：0 / 10</strong>
+      </div>
+      <p id="pack-subtitle">注意物資類別、適用對象、應對情境與生命權重。某些情境與家庭成員需要特定物資才能化解危機。</p>
+
+      <div class="filter-bar">
+        <input type="search" id="item-search" placeholder="搜尋物資名稱..." />
+        <select id="filter-type"></select>
+        <select id="filter-target"></select>
+        <button type="button" class="btn btn-secondary" id="btn-auto-suggest">智慧推薦參考</button>
+        <button type="button" class="btn btn-secondary" id="btn-clear-bag">清空重選</button>
+      </div>
+
+      <div class="items-grid" id="items-grid"></div>
+      <div id="pack-hints"></div>
+
+      <div class="actions-row">
+        <button type="button" class="btn btn-secondary" id="btn-back-setup">返回設定</button>
+        <button type="button" class="btn btn-primary" id="btn-start-sim" disabled>開始五日生存模擬</button>
+      </div>
+    </section>
+
+    <!-- Step 3: Simulation -->
+    <section class="card hidden" id="panel-sim">
+      <div class="sim-layout">
+        <div>
+          <div class="scene-banner">
+            <div class="scene-art-box" id="scene-art-box"></div>
+            <div>
+              <div class="option-badge" id="day-badge" style="font-weight:700;color:var(--accent);">Day 1 / 5</div>
+              <h2 id="event-title" style="margin:4px 0 6px;">事件標題</h2>
+              <p id="event-desc" style="margin:0;color:var(--muted);font-size:0.94rem;"></p>
+            </div>
+          </div>
+
+          <div id="choices-container"></div>
+          <div id="sim-feedback" class="alert-box alert-warn hidden"></div>
+        </div>
+
+        <aside class="card" style="margin-bottom:0;padding:18px;">
+          <h3 id="sidebar-bag-title" style="margin-top:0;">目前避難包物資</h3>
+          <div class="bag-tags" id="current-bag-tags"></div>
+
+          <h3 id="sidebar-log-title" style="margin-top:20px;">生存日誌</h3>
+          <ul class="log-list" id="event-log"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Step 4: Result & Debrief -->
+    <section class="card hidden" id="panel-result">
+      <div class="ending-hero">
+        <img id="ending-image" class="ending-img" src="/static/images/endings/adult_ending_1.jpg" alt="Ending illustration" />
+        <div>
+          <span class="brand-badge" id="ending-badge">ENDING</span>
+          <h2 id="ending-title" style="margin:8px 0 8px;">結局標題</h2>
+          <p id="ending-summary" style="margin:0 0 12px;"></p>
+          <div id="ending-stats" class="option-desc"></div>
+        </div>
+      </div>
+
+      <h3 id="debrief-heading">防災衛教檢討與缺口分析</h3>
+      <div id="debrief-list"></div>
+
+      <div class="actions-row">
+        <button type="button" class="btn btn-secondary" id="btn-replay-same">沿用相同設定重玩</button>
+        <button type="button" class="btn btn-primary" id="btn-restart-all">重新選擇家庭與災害</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/js/game.js"></script>
+</body>
+</html>
